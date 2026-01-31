@@ -1,0 +1,24 @@
+.topBar {
+  background: var(--color-primary);
+  color: var(--color-white);
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.text {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.icon {
+  margin-right: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .text {
+    font-size: 0.75rem;
+  }
+}

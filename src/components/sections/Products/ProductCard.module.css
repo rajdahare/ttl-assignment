@@ -1,0 +1,137 @@
+.card {
+  scroll-snap-align: start;
+  background: var(--color-white);
+  border-radius: 24px;
+  border: 1px solid #e2e2e2;
+  box-shadow: none;
+  transition: box-shadow var(--transition), transform var(--transition);
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1rem 1.25rem;
+}
+
+.card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 1.15;
+  background: #f2f2f2;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.fallback {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #e8e8e8 0%, #d8d8d8 100%);
+  display: none;
+}
+
+.fallbackVisible {
+  display: block !important;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-black);
+  margin-bottom: 0.35rem;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
+
+.supports {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.85rem;
+}
+
+.supportsLabel {
+  color: var(--color-text-muted);
+  margin-right: 0.25rem;
+}
+
+.supportItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #ddd;
+}
+
+.dot[data-color="orange"] { background: #f08a24; }
+.dot[data-color="peach"] { background: #f6c28b; }
+.dot[data-color="teal"] { background: #0aa6a6; }
+.dot[data-color="red"] { background: #c83a3a; }
+.dot[data-color="purple"] { background: #7a3e9d; }
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.perDay {
+  font-size: 0.8rem;
+  color: #6f6f6f;
+  background: #f3f3f3;
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+}
+
+.shopBtn {
+  align-self: flex-start;
+  border: 2px solid currentColor;
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background var(--transition), color var(--transition);
+}
+
+.shopBtn:hover {
+  background: currentColor;
+  color: var(--color-white);
+}
+
+.arrow {
+  font-weight: 700;
+}

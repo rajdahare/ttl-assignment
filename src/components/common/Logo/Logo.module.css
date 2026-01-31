@@ -1,0 +1,58 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logoImage {
+  height: 48px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-white);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.ttl {
+  line-height: 1;
+}
+
+.tagline {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: inherit;
+}
+
+.default .tagline {
+  color: var(--color-white);
+}
+
+.light .tagline {
+  color: var(--color-black);
+}
+
+.light .circle {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.footer .tagline {
+  color: var(--color-white);
+}
+
+.footer .circle {
+  background: var(--color-white);
+  color: var(--color-primary);
+}
